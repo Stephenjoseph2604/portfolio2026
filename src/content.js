@@ -33,7 +33,6 @@ import t8 from "./assets/training/t8.webp";
 import t10 from "./assets/training/t10.webp";
 import t11 from "./assets/training/t11.webp";
 import t12 from "./assets/training/t12.webp";
-// import t13 from "./assets/training/t13.webp";
 import t16 from "./assets/training/t16.webp";
 import t17 from "./assets/training/t17.webp";
 import t19 from "./assets/training/t19.webp";
@@ -93,36 +92,72 @@ import c5 from "./assets/certificate/c5.jpg";
 import c6 from "./assets/certificate/c6.jpg";
 import c7 from "./assets/certificate/c7.jpg";
 
-/* ── Images: projects (covers + screenshots) ─────────────────────────────── */
-import imgCrm from "./assets/projects/xamify.webp";
-import imgJob from "./assets/projects/skillbridge.webp";
-import imgJobList from "./assets/projects/jobportal.webp";
-import imgJobProfile from "./assets/projects/profile.webp";
-import imgMcqHome from "./assets/projects/homemcq.webp";
-import imgMcqQuiz from "./assets/projects/quiz.webp";
-import imgMcqAdmin from "./assets/projects/adminmcq.webp";
-import imgMcqStudents from "./assets/projects/stmcq.webp";
-import imgContestHome from "./assets/projects/code1.webp";
-import imgContestStart from "./assets/projects/code2.webp";
-import imgContestEditor from "./assets/projects/codeeditor.webp";
-import imgAlgo1 from "./assets/projects/algo1.webp";
-import imgAlgo2 from "./assets/projects/algo2.webp";
-import imgExplain from "./assets/projects/explain.webp";
-import imgExplain2 from "./assets/projects/explain2.webp";
-import imgNotes1 from "./assets/projects/notes1.webp";
-import imgNotes2 from "./assets/projects/notes2.webp";
-import imgBus3 from "./assets/projects/bus3.webp";
-import imgBus10 from "./assets/projects/bus10.webp";
-import imgBooks from "./assets/projects/book3.webp";
-import imgVv from "./assets/projects/vv.webp";
-import imgPassword from "./assets/projects/password3.webp";
-import imgStudentDash from "./assets/projects/student6.webp";
-import imgOldPortfolio from "./assets/projects/porfolio9.webp";
 
-import x360_1 from "./assets/projects/x360-1.png";
-import x360_2 from "./assets/projects/x360-2.png";
-import x360_3 from "./assets/projects/x360-3.png";
-import x360_4 from "./assets/projects/x360-4.png";
+import imgStudentDash from "./assets/projects/student6.webp";
+
+
+import x360_1 from "./assets/projects/x360/x360-1.png";
+import x360_2 from "./assets/projects/x360/x360-2.png";
+import x360_3 from "./assets/projects/x360/x360-3.png";
+import x360_4 from "./assets/projects/x360/x360-4.png";
+import x360_5 from "./assets/projects/x360/x360-5.png";
+
+import crm_1 from "./assets/projects/crm/crm-1.png";
+import crm_2 from "./assets/projects/crm/crm-2.png";
+import crm_3 from "./assets/projects/crm/crm-3.png";
+import crm_4 from "./assets/projects/crm/crm-4.png";
+import crm_5 from "./assets/projects/crm/crm-5.png";
+
+import mcq_1 from "./assets/projects/mcq/mcq-1.png";
+import mcq_2 from "./assets/projects/mcq/mcq-2.png";
+import mcq_3 from "./assets/projects/mcq/mcq-3.png";
+import mcq_4 from "./assets/projects/mcq/mcq-4.png";
+import mcq_5 from "./assets/projects/mcq/mcq-5.webp";
+
+import vv_1 from "./assets/projects/vv/vv-1.webp";
+import vv_2 from "./assets/projects/vv/vv-2.png";
+import vv_3 from "./assets/projects/vv/vv-3.png";
+import vv_4 from "./assets/projects/vv/vv-4.png";
+
+// for task -> task-1 to 7 in task folder
+// for bill -> bill-1 to 5 in bill folder
+// for chat -> chat-1 to 3 in chat folder
+// for ecom -> ecom-1 to 5 in ecom folder
+// for type -> type-1 to 3 in type folder
+// for weather -> weather-1  in weather folder
+
+import task_1 from "./assets/projects/task/task-1.png";
+import task_2 from "./assets/projects/task/task-2.png";
+import task_3 from "./assets/projects/task/task-3.png";
+import task_4 from "./assets/projects/task/task-4.png";
+import task_5 from "./assets/projects/task/task-5.png";
+import task_6 from "./assets/projects/task/task-6.png";
+import task_7 from "./assets/projects/task/task-7.png";
+
+import bill_1 from "./assets/projects/bill/bill-1.png";
+import bill_2 from "./assets/projects/bill/bill-2.png";
+import bill_3 from "./assets/projects/bill/bill-3.png";
+import bill_4 from "./assets/projects/bill/bill-4.png";
+import bill_5 from "./assets/projects/bill/bill-5.png";
+
+import ecom_1 from "./assets/projects/ecom/ecom-1.png";
+import ecom_2 from "./assets/projects/ecom/ecom-2.png";
+import ecom_3 from "./assets/projects/ecom/ecom-3.png";
+import ecom_4 from "./assets/projects/ecom/ecom-4.png";
+import ecom_5 from "./assets/projects/ecom/ecom-5.png";
+
+import chat_1 from "./assets/projects/chat/chat-1.png";
+import chat_2 from "./assets/projects/chat/chat-2.png";
+import chat_3 from "./assets/projects/chat/chat-3.png";
+
+import weather_1 from "./assets/projects/weather/weather-1.png";
+
+import type_1 from "./assets/projects/type/type-1.png";
+import type_2 from "./assets/projects/type/type-2.png";
+import type_3 from "./assets/projects/type/type-3.png";
+
+import explain_1 from "./assets/projects/explain/explain-1.webp";
+import explain_2 from "./assets/projects/explain/explain-2.webp";
 
 /* ── Images: skill logos ────────────────────────────────────────────────── */
 import reactLogo from "./assets/skills/react.png";
@@ -291,7 +326,7 @@ export const TOOLKIT = {
     "Express.js",
     "JWT",
     "Kotlin",
-    "Android"
+    "Android",
   ],
 };
 
@@ -773,228 +808,6 @@ export const PORTFOLIO = {
     },
   },
 
-  // projects: [
-  //   {
-  //     slug: "xamify-crm",
-  //     title: "Xamify",
-  //     type: "Training management CRM",
-  //     category: "Full Stack",
-  //     year: "2024",
-  //     status: "Live",
-  //     cover: imgCrm,
-  //     summary: "An admin dashboard for running a training institute — trainers, students, colleges, batches, courses, quizzes and payments in one place.",
-  //     links: { live: "", github: "" },
-  //     stack: ["Spring Boot", "React", "MySQL", "JWT"],
-  //     overview: "Xamify brings the day-to-day operations of a training institute into a *single dashboard*. Admins see active students, running and completed batches, courses and quizzes at a glance, and manage everything from one sidebar.",
-  //     features: [
-  //       "At-a-glance dashboard: active students, active and completed batches, courses and quizzes",
-  //       "Trainer profiles with contact details",
-  //       "Student, college and batch management",
-  //       "Courses, assignments and attendance tracking",
-  //       "Quiz scheduling with an upcoming-quizzes panel",
-  //       "Messages, notifications and payments modules",
-  //     ],
-  //     screenshots: [{ src: imgCrm, caption: "Admin dashboard" }],
-  //   },
-  //   {
-  //     slug: "skillbridge",
-  //     title: "SkillBridge",
-  //     type: "Job portal platform",
-  //     category: "Full Stack",
-  //     year: "2024",
-  //     status: "Live",
-  //     cover: imgJob,
-  //     summary: "Full-stack job portal connecting developers with opportunities via smart skill-based matching.",
-  //     links: { live: "", github: "" },
-  //     stack: ["React", "Spring Boot", "MySQL", "JWT Auth", "REST API"],
-  //     overview: "SkillBridge is a job-matching platform built for developers. Candidates upload profiles, take skill assessments, and get matched with roles posted by verified companies — no more spray-and-pray applications.",
-  //     challenge: "Traditional portals required candidates to manually apply to hundreds of roles while companies drowned in unfiltered applications. Both sides wasted enormous time with zero quality filtering.",
-  //     solution: "Built a smart matching engine using skill-tag intersection scoring, a Spring Boot REST backend, lazy-loading React SPA, and a JWT-secured multi-tenant auth system with separate Candidate and Recruiter dashboards.",
-  //     features: [
-  //       "Smart skill-based job-matching algorithm",
-  //       "Separate dashboards for candidates and recruiters",
-  //       "Resume upload and auto-parsing",
-  //       "Kanban-style application pipeline tracker",
-  //       "Company profile and job-posting management",
-  //       "Real-time notification system",
-  //       "Admin panel for platform moderation",
-  //     ],
-  //     results: [
-  //       { value: "3",   label: "User roles" },
-  //       { value: "95%", label: "Match accuracy" },
-  //       { value: "2×",  label: "Hire rate lift" },
-  //       { value: "40%", label: "Time-to-hire cut" },
-  //     ],
-  //     screenshots: [
-  //       { src: imgJob, caption: "Job search with filters — dark theme" },
-  //       { src: imgJobList, caption: "Job search — light theme" },
-  //       { src: imgJobProfile, caption: "Candidate profile & applications" },
-  //     ],
-  //   },
-  //   {
-  //     slug: "xplore-mcq-platform",
-  //     title: "Xplore MCQ Platform",
-  //     type: "Online assessment platform",
-  //     category: "EdTech",
-  //     year: "2026",
-  //     cover: imgMcqHome,
-  //     summary: "Test your skills with comprehensive MCQs across technical, aptitude, logical and English topics.",
-  //     links: { live: "", github: "" },
-  //     features: [
-  //       "Topic-wise tests: technical, aptitude, logical and English",
-  //       "Timed quizzes with a question navigator",
-  //       "Admin dashboard for categories, questions, quizzes and students",
-  //       "Student management with search and department filters",
-  //     ],
-  //     screenshots: [
-  //       { src: imgMcqHome, caption: "Landing page" },
-  //       { src: imgMcqQuiz, caption: "Quiz with question navigator" },
-  //       { src: imgMcqAdmin, caption: "Admin dashboard" },
-  //       { src: imgMcqStudents, caption: "Student management" },
-  //     ],
-  //   },
-  //   {
-  //     slug: "xplore-coding-contest",
-  //     title: "Xplore Coding Contest 2026",
-  //     type: "Coding contest platform",
-  //     category: "EdTech",
-  //     year: "2026",
-  //     cover: imgContestStart,
-  //     summary: "Solve real-world coding challenges using your own logic, speed and problem-solving skills.",
-  //     links: { live: "", github: "" },
-  //     features: [
-  //       "In-browser code editor beside the problem statement",
-  //       "Time-bound contest rounds",
-  //       "Skill-based challenges with examples and test cases",
-  //     ],
-  //     screenshots: [
-  //       { src: imgContestHome, caption: "Contest welcome screen" },
-  //       { src: imgContestStart, caption: "Start screen" },
-  //       { src: imgContestEditor, caption: "Problem & code editor" },
-  //     ],
-  //   },
-  //   {
-  //     slug: "algoprep",
-  //     title: "AlgoPrep",
-  //     type: "Interview preparation platform",
-  //     category: "EdTech",
-  //     cover: imgAlgo1,
-  //     summary: "Ace interviews, land the job — practise top interview coding questions with detailed solutions and approaches.",
-  //     links: { live: "", github: "" },
-  //     screenshots: [
-  //       { src: imgAlgo1, caption: "Landing page" },
-  //       { src: imgAlgo2, caption: "Problem list by difficulty" },
-  //     ],
-  //   },
-  //   {
-  //     slug: "explain-it-back",
-  //     title: "Explain It Back",
-  //     type: "AI-powered learning app",
-  //     category: "EdTech",
-  //     cover: imgExplain,
-  //     summary: "Master any subject by teaching it back to AI — it spots the gaps in your understanding and helps you learn faster.",
-  //     links: { live: "", github: "" },
-  //     features: [
-  //       "Explain a concept in your own words",
-  //       "AI analysis report with an understanding score",
-  //       "See what you got right and what you missed",
-  //     ],
-  //     screenshots: [
-  //       { src: imgExplain, caption: "Landing page" },
-  //       { src: imgExplain2, caption: "Explanation & analysis report" },
-  //     ],
-  //   },
-  //   {
-  //     slug: "notesshare",
-  //     title: "NotesShare",
-  //     type: "Notes sharing platform",
-  //     category: "Web Apps",
-  //     cover: imgNotes1,
-  //     summary: "A platform where admins share educational notes and students access them instantly — download, learn and excel.",
-  //     links: { live: "", github: "" },
-  //     screenshots: [
-  //       { src: imgNotes1, caption: "Landing page" },
-  //       { src: imgNotes2, caption: "Notes library" },
-  //     ],
-  //   },
-  //   {
-  //     slug: "busbuddy",
-  //     title: "BusBuddy",
-  //     type: "Bus ticket booking",
-  //     category: "Web Apps",
-  //     cover: imgBus10,
-  //     summary: "Bus ticket booking with seat selection and journey details.",
-  //     links: { live: "", github: "" },
-  //     screenshots: [
-  //       { src: imgBus10, caption: "Seat selection" },
-  //       { src: imgBus3, caption: "Services overview" },
-  //     ],
-  //   },
-  //   {
-  //     slug: "student-dashboard",
-  //     title: "Student Performance Dashboard",
-  //     type: "Academic analytics",
-  //     category: "Web Apps",
-  //     cover: imgStudentDash,
-  //     summary: "A student's attendance, academic scores and assignment status at a glance.",
-  //     links: { live: "", github: "" },
-  //     screenshots: [{ src: imgStudentDash, caption: "Performance dashboard" }],
-  //   },
-  //   {
-  //     slug: "vergevector",
-  //     title: "VergeVector",
-  //     type: "Marketing agency website",
-  //     category: "Websites & Tools",
-  //     cover: imgVv,
-  //     summary: "Website for a B2B marketing-automation agency — Marketo-first marketing automation that turns intent into revenue.",
-  //     links: { live: "", github: "" },
-  //     screenshots: [{ src: imgVv, caption: "Home page" }],
-  //   },
-  //   {
-  //     slug: "sj-pagehub",
-  //     title: "SJ PageHub",
-  //     type: "Book catalogue",
-  //     category: "Websites & Tools",
-  //     cover: imgBooks,
-  //     summary: "A book catalogue listing titles, authors, book numbers and prices.",
-  //     links: { live: "", github: "" },
-  //     screenshots: [{ src: imgBooks, caption: "Catalogue" }],
-  //   },
-  //   {
-  //     slug: "password-generator",
-  //     title: "Strong Password Generator",
-  //     type: "Utility tool",
-  //     category: "Websites & Tools",
-  //     cover: imgPassword,
-  //     summary: "Generate strong passwords with a custom length and character options.",
-  //     links: { live: "", github: "" },
-  //     screenshots: [{ src: imgPassword, caption: "Generator" }],
-  //   },
-  //   {
-  //     slug: "developer-portfolio",
-  //     title: "Developer Portfolio",
-  //     type: "Personal portfolio website (previous version)",
-  //     category: "Websites & Tools",
-  //     year: "2023",
-  //     status: "Archived",
-  //     cover: imgOldPortfolio,
-  //     summary: "Personal developer portfolio built with React, Tailwind CSS, and Framer Motion.",
-  //     links: { live: "", github: "" },
-  //     stack: ["React", "Tailwind CSS", "Framer Motion", "Vite"],
-  //     overview: "A performant, animated personal portfolio showcasing projects, skills, and corporate training work. Designed with a dark-luxury aesthetic and fully responsive across all breakpoints.",
-  //     challenge: "Most developer portfolios feel generic — cookie-cutter templates with identical layouts. The goal was a distinctive, memorable experience that communicates both technical depth and design sensibility.",
-  //     solution: "Committed to a dark-luxury editorial aesthetic with Syne + JetBrains Mono typography, magnetic 3D tilt interactions, per-section accent colours, and cohesive atmospheric backgrounds across every section.",
-  //     features: [
-  //       "Magnetic 3D tilt interactions on all cards",
-  //       "Animated bento grid hero section",
-  //       "Skills bento with per-skill accent colours",
-  //       "Portfolio section with filter and reveal system",
-  //       "FAQ, Testimonials, and Services sections",
-  //       "Fully responsive across mobile, tablet, desktop",
-  //     ],
-  //     screenshots: [{ src: imgOldPortfolio, caption: "Home page" }],
-  //   },
-  // ],
   projects: [
     {
       slug: "unified-field-crm",
@@ -1003,7 +816,7 @@ export const PORTFOLIO = {
       category: "Full Stack",
       year: "2026",
       status: "Live",
-      cover: imgCrm,
+      cover: crm_1,
       summary:
         "One enterprise application that replaces three separate tools: employee tracking, customer management and accounting, with GPS attendance, quotations, invoicing and finance built in.",
       links: { live: "", github: "" },
@@ -1037,9 +850,11 @@ export const PORTFOLIO = {
         { value: "1", label: "Single login" },
       ],
       screenshots: [
-        { src: imgCrm, caption: "Dashboard" },
-        { src: imgJob, caption: "Attendance & GPS tracking" },
-        { src: imgStudentDash, caption: "Quotations & invoices" },
+        { src: crm_1, caption: "Dashboard" },
+        { src: crm_2, caption: "Sales & Tracking" },
+        { src: crm_3, caption: "Checkin & Location tracking" },
+        { src: crm_4, caption: "Financial management" },
+        { src: crm_5, caption: "Quotations & Invoices" },
       ],
     },
     {
@@ -1089,6 +904,7 @@ export const PORTFOLIO = {
         { src: x360_2, caption: "Attendance management" },
         { src: x360_3, caption: "Finance management" },
         { src: x360_4, caption: "Lead management" },
+        { src: x360_5, caption: "Holiday management" },
       ],
     },
     {
@@ -1098,7 +914,7 @@ export const PORTFOLIO = {
       category: "EdTech",
       year: "2026",
       status: "Live",
-      cover: imgMcqHome,
+      cover: mcq_1,
       summary:
         "An enterprise platform for online tests with anti-cheat detection, plus live multi-team quiz games with real-time scoreboards.",
       links: { live: "", github: "" },
@@ -1124,10 +940,177 @@ export const PORTFOLIO = {
         { value: "Excel", label: "Report export" },
       ],
       screenshots: [
-        { src: imgMcqHome, caption: "Landing page" },
-        { src: imgMcqQuiz, caption: "Test with question navigator" },
-        { src: imgMcqAdmin, caption: "Admin dashboard" },
-        { src: imgCrm, caption: "Live scoreboard" },
+        { src: mcq_1, caption: "Admin dashboard" },
+        { src: mcq_2, caption: "Quiz Reports Management" },
+        { src: mcq_3, caption: "Game management" },
+        { src: mcq_4, caption: "Questions Management" },
+        { src: mcq_5, caption: "Test with question navigator" },
+      ],
+    },
+
+    {
+      slug: "takly",
+      title: "Takly",
+      type: "Industry task management app",
+      category: "Full Stack",
+      year: "2026",
+      status: "Live",
+      cover: task_1,
+      summary:
+        "A task management app for industries: employees and departments, task tracking with drag and drop, reports and project-wide tracking with budgets.",
+      links: { live: "", github: "" },
+      stack: ["React", "Node.js", "Express", "MySQL", "JWT"],
+      overview:
+        "Takly gives industries *one place to plan, assign and track work*. Employees, departments, tasks and project budgets all live in a single app, so managers always know where every project stands.",
+      challenge:
+        "Teams were managing tasks across chats, sheets and memory. There was no clear view of who was working on what, how far a project had progressed, or whether it was staying within budget.",
+      solution:
+        "Built a role-based task platform with employee and department management, a drag-and-drop board for task status, and reporting that rolls up into an overall project view with budget tracking.",
+      features: [
+        "Employee and department management",
+        "Task creation, assignment and status tracking",
+        "Drag-and-drop task board",
+        "Reports and analysis",
+        "Overall project tracking with budgets",
+      ],
+      results: [
+        { value: "Drag & Drop", label: "Status board" },
+        { value: "Budget", label: "Project tracking" },
+        { value: "Reports", label: "Built-in analysis" },
+      ],
+      screenshots: [
+        { src: task_1, caption: "Dashboard" },
+        { src: task_2, caption: "Employee management" },
+        { src: task_3, caption: "Department management" },
+        { src: task_4, caption: "Task board with drag and drop" },
+        { src: task_5, caption: "Task status tracking" },
+        { src: task_6, caption: "Reports & analysis" },
+        { src: task_7, caption: "Project tracking & budgets" },
+      ],
+    },
+    {
+      slug: "enterprise-billing-system",
+      title: "Enterprise Billing System",
+      type: "Department store billing software",
+      category: "Full Stack",
+      year: "2025",
+      status: "Live",
+      cover: bill_1,
+      summary:
+        "A billing system for department stores with product management, receipt generation and email delivery of bills.",
+      links: { live: "", github: "" },
+      stack: ["React", "Node.js", "Express", "MySQL"],
+      overview:
+        "A billing application built for the *counter of a department store*. Staff add products to a bill, generate a receipt and email it to the customer, while product stock and details are managed in the same system.",
+      features: [
+        "Fast billing for department store counters",
+        "Product management",
+        "Receipt generation",
+        "Send bills to customers by email",
+      ],
+      screenshots: [
+        { src: bill_1, caption: "Billing screen" },
+        { src: bill_2, caption: "Product management" },
+        { src: bill_3, caption: "Cart & payment" },
+        { src: bill_4, caption: "Receipt generation" },
+        { src: bill_5, caption: "Email bill to customer" },
+      ],
+    },
+    {
+      slug: "ecommerce-ui",
+      title: "E-Commerce UI",
+      type: "Clothing store storefront design",
+      category: "Web Apps",
+      year: "2025",
+      cover: ecom_1,
+      summary:
+        "A modern, elegant e-commerce UI for a clothing shop: product listing with filters, product detail page, checkout and order placement.",
+      links: { live: "", github: "" },
+      stack: ["React", "Tailwind CSS"],
+      overview:
+        "A clean, professional storefront for a *clothing shop*, designed around how people actually shop: browse, filter, view, buy.",
+      features: [
+        "Products page with precise filters",
+        "Detailed product view page",
+        "Checkout flow",
+        "Order placement page",
+        "Modern, elegant and fully responsive design",
+      ],
+      screenshots: [
+        { src: ecom_1, caption: "Home page" },
+        { src: ecom_2, caption: "Products with filters" },
+        { src: ecom_3, caption: "Product view" },
+        { src: ecom_4, caption: "Checkout" },
+        { src: ecom_5, caption: "Order placement" },
+      ],
+    },
+    {
+      slug: "chatify",
+      title: "Chatify",
+      type: "Real-time chat application",
+      category: "Full Stack",
+      year: "2025",
+      cover: chat_1,
+      summary:
+        "A real-time chat app with live notifications, sound effects and image sharing, built to learn how WebSockets work.",
+      links: { live: "", github: "" },
+      stack: ["MongoDB", "Express", "React", "Node.js", "WebSockets"],
+      overview:
+        "Chatify was built to *understand WebSocket concepts and workflow* by creating a real, working chat product on the MERN stack with MongoDB.",
+      features: [
+        "Real-time messaging over WebSockets",
+        "Live notifications",
+        "Sound effects for incoming messages",
+        "Image upload and sharing",
+      ],
+      screenshots: [
+        { src: chat_1, caption: "Chat screen" },
+        { src: chat_2, caption: "Image sharing" },
+        { src: chat_3, caption: "Live notifications" },
+      ],
+    },
+    {
+      slug: "weather-x",
+      title: "Weather X",
+      type: "Real-time weather app",
+      category: "Web Apps",
+      year: "2025",
+      cover: weather_1,
+      summary:
+        "A real-time weather app powered by the OpenWeather API, built to learn how external APIs link into enterprise applications.",
+      links: { live: "", github: "" },
+      stack: ["React", "OpenWeather API"],
+      overview:
+        "Weather X shows *live weather for any city* using the OpenWeather API. It was created to practise connecting external APIs, a skill that carries straight into enterprise applications.",
+      features: [
+        "Real-time weather data from OpenWeather API",
+        "Search weather by city",
+        "Clean, easy-to-read interface",
+      ],
+      screenshots: [{ src: weather_1, caption: "Current weather" }],
+    },
+    {
+      slug: "speed-type",
+      title: "Speed Type",
+      type: "Typing speed & accuracy analyser",
+      category: "Websites & Tools",
+      year: "2025",
+      cover: type_1,
+      summary:
+        "A typing test app that measures speed and accuracy, built for my own practice and learning.",
+      links: { live: "", github: "" },
+      stack: ["React", "JavaScript"],
+      overview:
+        "Speed Type is a typing practice tool I built for *myself, for learning*. It measures how fast and how accurately you type and shows the analysis when you finish.",
+      features: [
+        "Typing speed measurement",
+        "Accuracy analysis",
+        "Instant result summary",
+      ],
+      screenshots: [
+        { src: type_1, caption: "Typing test" },
+        { src: type_2, caption: "Live speed & accuracy" },
+        { src: type_3, caption: "Result analysis" },
       ],
     },
     {
@@ -1137,7 +1120,7 @@ export const PORTFOLIO = {
       category: "Web Apps",
       year: "2026",
       status: "Live",
-      cover: imgVv,
+      cover: vv_1,
       summary:
         "A fully responsive sales web application for a marketing-automation client, with email integration and an admin dashboard.",
       links: { live: "", github: "" },
@@ -1160,8 +1143,10 @@ export const PORTFOLIO = {
         "Custom domain with production hosting",
       ],
       screenshots: [
-        { src: imgVv, caption: "Home page" },
-        { src: imgStudentDash, caption: "Admin dashboard" },
+        { src: vv_1, caption: "Home page" },
+        { src: vv_2, caption: "Service page" },
+        { src: vv_3, caption: "Cards Section" },
+        { src: vv_4, caption: "Contact page" },
       ],
     },
     {
@@ -1171,7 +1156,7 @@ export const PORTFOLIO = {
       category: "EdTech",
       year: "2026",
       status: "Live",
-      cover: imgExplain,
+      cover: explain_1,
       summary:
         "Explain a concept in your own words and get instant AI analysis showing what you understood and what you missed.",
       links: { live: "", github: "" },
@@ -1194,8 +1179,8 @@ export const PORTFOLIO = {
         "Quick, simple interface built for fast feedback",
       ],
       screenshots: [
-        { src: imgExplain, caption: "Landing page" },
-        { src: imgExplain2, caption: "Explanation & analysis report" },
+        { src: explain_1, caption: "Landing page" },
+        { src: explain_2, caption: "Explanation & analysis report" },
       ],
     },
     {
@@ -1220,7 +1205,7 @@ export const PORTFOLIO = {
       ],
       screenshots: [
         { src: imgStudentDash, caption: "Performance dashboard" },
-        { src: imgMcqStudents, caption: "Student management" },
+        { src: imgStudentDash, caption: "Student management" },
       ],
     },
   ],
@@ -1262,7 +1247,7 @@ export const TRAINING = {
       description:
         "Karunanidhi Institute of Technology, Coimbatore, Tamil Nadu · 1 month. Hands-on MERN training where students build and ship a complete web application.",
     },
-    
+
     {
       title: "Java Full Stack Workshop",
       category: "1 Week",
@@ -1365,52 +1350,52 @@ export const SKILLS = {
   intro:
     "The languages, frameworks and tools I reach for every day — grouped by where they live in the stack.",
   items: [
-    { name: "React",            category: "Frontend",  logo: reactLogo },
-    { name: "HTML",             category: "Frontend",  logo: htmlLogo },
-    { name: "CSS",              category: "Frontend",  logo: cssLogo },
-    { name: "Tailwind CSS",     category: "Frontend",  logo: tailwindLogo },
-    { name: "Redux",            category: "Frontend",  logo: reduxLogo },
+    { name: "React", category: "Frontend", logo: reactLogo },
+    { name: "HTML", category: "Frontend", logo: htmlLogo },
+    { name: "CSS", category: "Frontend", logo: cssLogo },
+    { name: "Tailwind CSS", category: "Frontend", logo: tailwindLogo },
+    { name: "Redux", category: "Frontend", logo: reduxLogo },
 
-    { name: "JavaScript",       category: "Languages", logo: jsLogo },
-    { name: "TypeScript",       category: "Languages", logo: tsLogo },
-    { name: "Java",             category: "Languages", logo: javaLogo },
-    { name: "Python",           category: "Languages", logo: pyLogo },
-    { name: "Kotlin",           category: "Languages", logo: ktLogo },
+    { name: "JavaScript", category: "Languages", logo: jsLogo },
+    { name: "TypeScript", category: "Languages", logo: tsLogo },
+    { name: "Java", category: "Languages", logo: javaLogo },
+    { name: "Python", category: "Languages", logo: pyLogo },
+    { name: "Kotlin", category: "Languages", logo: ktLogo },
 
-    { name: "Spring Boot",      category: "Backend",   logo: springbootLogo },
-    { name: "Spring Framework", category: "Backend",   logo: springLogo },
-    { name: "Node.js",          category: "Backend",   logo: nodeLogo },
-    { name: "Express.js",       category: "Backend",   logo: expressLogo },
-    { name: "REST APIs",        category: "Backend",   logo: apiLogo },
+    { name: "Spring Boot", category: "Backend", logo: springbootLogo },
+    { name: "Spring Framework", category: "Backend", logo: springLogo },
+    { name: "Node.js", category: "Backend", logo: nodeLogo },
+    { name: "Express.js", category: "Backend", logo: expressLogo },
+    { name: "REST APIs", category: "Backend", logo: apiLogo },
 
-    { name: "MySQL",            category: "Databases", logo: mysqlLogo },
-    { name: "MongoDB",          category: "Databases", logo: mongoLogo },
-    { name: "Supabase",         category: "Databases", logo: sbLogo },
+    { name: "MySQL", category: "Databases", logo: mysqlLogo },
+    { name: "MongoDB", category: "Databases", logo: mongoLogo },
+    { name: "Supabase", category: "Databases", logo: sbLogo },
 
-    { name: "JWT Auth",         category: "Security",  logo: jwtLogo },
-    { name: "Spring Security",  category: "Security",  logo: securityLogo },
+    { name: "JWT Auth", category: "Security", logo: jwtLogo },
+    { name: "Spring Security", category: "Security", logo: securityLogo },
 
-    { name: "Android",          category: "Mobile",    logo: androidLogo },
+    { name: "Android", category: "Mobile", logo: androidLogo },
 
-    { name: "MilesWeb",         category: "Hosting & Deployment", logo: milesweb },
-    { name: "Netlify",          category: "Hosting & Deployment", logo: netlify },
-    { name: "Render",           category: "Hosting & Deployment", logo: render },
-    { name: "GoDaddy",          category: "Hosting & Deployment", logo: godaddy },
+    { name: "MilesWeb", category: "Hosting & Deployment", logo: milesweb },
+    { name: "Netlify", category: "Hosting & Deployment", logo: netlify },
+    { name: "Render", category: "Hosting & Deployment", logo: render },
+    { name: "GoDaddy", category: "Hosting & Deployment", logo: godaddy },
 
-    { name: "Claude Code",      category: "AI Tools",  logo: clLogo },
-    { name: "Antigravity",      category: "AI Tools",  logo: antigravityLogo },
-    { name: "ChatGPT",          category: "AI Tools",  logo: chatgpt },
-    { name: "Gemini",           category: "AI Tools",  logo: gemini },
-    { name: "Perplexity",       category: "AI Tools",  logo: perplexity },
+    { name: "Claude Code", category: "AI Tools", logo: clLogo },
+    { name: "Antigravity", category: "AI Tools", logo: antigravityLogo },
+    { name: "ChatGPT", category: "AI Tools", logo: chatgpt },
+    { name: "Gemini", category: "AI Tools", logo: gemini },
+    { name: "Perplexity", category: "AI Tools", logo: perplexity },
 
-    { name: "Git",              category: "Tools",     logo: git },
-    { name: "GitHub",           category: "Tools",     logo: github },
-    { name: "VS Code",          category: "Tools",     logo: vsLogo },
-    { name: "IntelliJ IDEA",    category: "Tools",     logo: intellijLogo },
-    { name: "Eclipse IDE",      category: "Tools",     logo: eclipseLogo },
-    { name: "Postman",          category: "Tools",     logo: postmanLogo },
+    { name: "Git", category: "Tools", logo: git },
+    { name: "GitHub", category: "Tools", logo: github },
+    { name: "VS Code", category: "Tools", logo: vsLogo },
+    { name: "IntelliJ IDEA", category: "Tools", logo: intellijLogo },
+    { name: "Eclipse IDE", category: "Tools", logo: eclipseLogo },
+    { name: "Postman", category: "Tools", logo: postmanLogo },
 
-    { name: "Data Structures",  category: "Core",      logo: dataLogo },
+    { name: "Data Structures", category: "Core", logo: dataLogo },
   ],
 };
 /* ═══════════════════════════════════════════════════════════════════════════
@@ -1929,61 +1914,33 @@ export const GALLERY = {
     t2,
     t3,
     t4,
-    t5,
     t7,
-    t8,
-    t10,
     t11,
-    t12,
     t16,
-    t17,
     t19,
-    t21,
     t22,
-    t23,
     t24,
     t25,
-    t27,
     t28,
     t29,
-    t30,
-    t31,
     t34,
     t35,
-    t36,
     t37,
     t38,
-    t39,
-    t40,
-    t41,
-    t42,
     t43,
     t44,
-    t45,
-    t46,
     t47,
     t48,
     t49,
     t50,
-    t51,
     t52,
     t53,
     t54,
-    t55,
     t56,
     t57,
-    t58,
-    t59,
     a1,
     a2,
     a3,
-    a4,
-    a5,
-    a6,
-    a7,
-    a8,
-    a9,
-    a10,
   ].map((src) => ({ src, alt: "Training session" })),
 };
 
