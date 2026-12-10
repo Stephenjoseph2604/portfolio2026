@@ -981,10 +981,10 @@ export const PORTFOLIO = {
       screenshots: [
         { src: task_1, caption: "Dashboard" },
         { src: task_2, caption: "Employee management" },
-        { src: task_3, caption: "Department management" },
-        { src: task_4, caption: "Task board with drag and drop" },
-        { src: task_5, caption: "Task status tracking" },
-        { src: task_6, caption: "Reports & analysis" },
+        { src: task_3, caption: "Task board with drag and drop" },
+        { src: task_4, caption: "Reports & analysis" },
+        { src: task_5, caption: "Notifications" },
+        { src: task_6, caption: "Task tracking" },
         { src: task_7, caption: "Project tracking & budgets" },
       ],
     },
@@ -1009,9 +1009,9 @@ export const PORTFOLIO = {
         "Send bills to customers by email",
       ],
       screenshots: [
-        { src: bill_1, caption: "Billing screen" },
-        { src: bill_2, caption: "Product management" },
-        { src: bill_3, caption: "Cart & payment" },
+        { src: bill_1, caption: "Dashboard" },
+        { src: bill_2, caption: "Billing screen" },
+        { src: bill_3, caption: "Product management" },
         { src: bill_4, caption: "Receipt generation" },
         { src: bill_5, caption: "Email bill to customer" },
       ],
@@ -1039,9 +1039,9 @@ export const PORTFOLIO = {
       screenshots: [
         { src: ecom_1, caption: "Home page" },
         { src: ecom_2, caption: "Products with filters" },
-        { src: ecom_3, caption: "Product view" },
-        { src: ecom_4, caption: "Checkout" },
-        { src: ecom_5, caption: "Order placement" },
+        { src: ecom_3, caption: "Cart view" },
+        { src: ecom_4, caption: "Checkout & Payment" },
+        { src: ecom_5, caption: "Product View" },
       ],
     },
     {
@@ -1064,9 +1064,9 @@ export const PORTFOLIO = {
         "Image upload and sharing",
       ],
       screenshots: [
-        { src: chat_1, caption: "Chat screen" },
-        { src: chat_2, caption: "Image sharing" },
-        { src: chat_3, caption: "Live notifications" },
+        { src: chat_1, caption: "Sign-in screen" },
+        { src: chat_2, caption: "Chat screen with notifications" },
+        { src: chat_3, caption: "Image sharing" },
       ],
     },
     {
@@ -1108,9 +1108,9 @@ export const PORTFOLIO = {
         "Instant result summary",
       ],
       screenshots: [
-        { src: type_1, caption: "Typing test" },
-        { src: type_2, caption: "Live speed & accuracy" },
-        { src: type_3, caption: "Result analysis" },
+        { src: type_1, caption: "Typing test with Live speed & accuracy" },
+        { src: type_2, caption: "Result analysis" },
+        { src: type_3, caption: "History Page" },
       ],
     },
     {
@@ -1183,31 +1183,31 @@ export const PORTFOLIO = {
         { src: explain_2, caption: "Explanation & analysis report" },
       ],
     },
-    {
-      slug: "student-management-system",
-      title: "Student Management System",
-      type: "College management system",
-      category: "EdTech",
-      year: "2026",
-      status: "Live",
-      cover: imgStudentDash,
-      summary:
-        "A system for colleges to manage staff and students, exam marks, assignments, mark analysis and upcoming events.",
-      links: { live: "", github: "" },
-      overview:
-        "A single system where colleges manage *staff, students, exams and assignments*, with mark analysis and event updates built in.",
-      features: [
-        "Staff and student management",
-        "Exam marks entry and management",
-        "Assignment management",
-        "Student mark analysis",
-        "Upcoming event updates",
-      ],
-      screenshots: [
-        { src: imgStudentDash, caption: "Performance dashboard" },
-        { src: imgStudentDash, caption: "Student management" },
-      ],
-    },
+    // {
+    //   slug: "student-management-system",
+    //   title: "Student Management System",
+    //   type: "College management system",
+    //   category: "EdTech",
+    //   year: "2026",
+    //   status: "Live",
+    //   cover: imgStudentDash,
+    //   summary:
+    //     "A system for colleges to manage staff and students, exam marks, assignments, mark analysis and upcoming events.",
+    //   links: { live: "", github: "" },
+    //   overview:
+    //     "A single system where colleges manage *staff, students, exams and assignments*, with mark analysis and event updates built in.",
+    //   features: [
+    //     "Staff and student management",
+    //     "Exam marks entry and management",
+    //     "Assignment management",
+    //     "Student mark analysis",
+    //     "Upcoming event updates",
+    //   ],
+    //   screenshots: [
+    //     { src: imgStudentDash, caption: "Performance dashboard" },
+    //     { src: imgStudentDash, caption: "Student management" },
+    //   ],
+    // },
   ],
 };
 
