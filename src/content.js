@@ -27,51 +27,34 @@ import t1 from "./assets/training/t1.webp";
 import t2 from "./assets/training/t2.webp";
 import t3 from "./assets/training/t3.webp";
 import t4 from "./assets/training/t4.webp";
-import t5 from "./assets/training/t5.webp";
 import t7 from "./assets/training/t7.webp";
-import t8 from "./assets/training/t8.webp";
 import t10 from "./assets/training/t10.webp";
 import t11 from "./assets/training/t11.webp";
 import t12 from "./assets/training/t12.webp";
 import t16 from "./assets/training/t16.webp";
-import t17 from "./assets/training/t17.webp";
 import t19 from "./assets/training/t19.webp";
-import t21 from "./assets/training/t21.webp";
 import t22 from "./assets/training/t22.webp";
-import t23 from "./assets/training/t23.webp";
 import t24 from "./assets/training/t24.webp";
 import t25 from "./assets/training/t25.webp";
-import t27 from "./assets/training/t27.webp";
 import t28 from "./assets/training/t28.webp";
 import t29 from "./assets/training/t29.webp";
-import t30 from "./assets/training/t30.webp";
-import t31 from "./assets/training/t31.webp";
 import t34 from "./assets/training/t34.jpg";
 import t35 from "./assets/training/t35.png";
 import t36 from "./assets/training/t36.jpg";
 import t37 from "./assets/training/t37.jpg";
 import t38 from "./assets/training/t38.jpg";
-import t39 from "./assets/training/t39.jpg";
-import t40 from "./assets/training/t40.jpg";
-import t41 from "./assets/training/t41.jpg";
-import t42 from "./assets/training/t42.jpg";
 import t43 from "./assets/training/t43.jpg";
 import t44 from "./assets/training/t44.jpg";
-import t45 from "./assets/training/t45.jpg";
 import t46 from "./assets/training/t46.jpg";
 import t47 from "./assets/training/t47.jpg";
 import t48 from "./assets/training/t48.jpg";
 import t49 from "./assets/training/t49.jpg";
 import t50 from "./assets/training/t50.jpg";
-import t51 from "./assets/training/t51.webp";
 import t52 from "./assets/training/t52.webp";
 import t53 from "./assets/training/t53.jpg";
 import t54 from "./assets/training/t54.jpg";
-import t55 from "./assets/training/t55.jpg";
 import t56 from "./assets/training/t56.jpg";
 import t57 from "./assets/training/t57.jpg";
-import t58 from "./assets/training/t58.jpg";
-import t59 from "./assets/training/t59.jpg";
 
 import a1 from "./assets/certificate/a1.jpg";
 import a2 from "./assets/certificate/a2.jpg";
@@ -80,17 +63,14 @@ import a4 from "./assets/certificate/a4.jpg";
 import a5 from "./assets/certificate/a5.png";
 import a6 from "./assets/certificate/a6.jpg";
 import a7 from "./assets/certificate/a7.jpg";
-import a8 from "./assets/certificate/a8.png";
 import a9 from "./assets/certificate/a9.jpg";
 import a10 from "./assets/certificate/a10.png";
 
 import c1 from "./assets/certificate/c1.jpg";
 import c2 from "./assets/certificate/c2.jpg";
-import c3 from "./assets/certificate/c3.jpg";
 import c4 from "./assets/certificate/c1.jpg";
 import c5 from "./assets/certificate/c5.jpg";
 import c6 from "./assets/certificate/c6.jpg";
-import c7 from "./assets/certificate/c7.jpg";
 
 
 import imgStudentDash from "./assets/projects/student6.webp";
@@ -159,6 +139,13 @@ import type_3 from "./assets/projects/type/type-3.png";
 import explain_1 from "./assets/projects/explain/explain-1.webp";
 import explain_2 from "./assets/projects/explain/explain-2.webp";
 
+
+import jp_1 from "./assets/projects/jp/jp-1.png";
+import jp_2 from "./assets/projects/jp/jp-2.png";
+import jp_3 from "./assets/projects/jp/jp-3.png";
+
+
+
 /* ── Images: skill logos ────────────────────────────────────────────────── */
 import reactLogo from "./assets/skills/react.png";
 import reduxLogo from "./assets/skills/redux.png";
@@ -221,8 +208,8 @@ export const SITE = {
   timeZone: "Asia/Kolkata", // drives the live clock
   timeZoneLabel: "IST",
   email: "sj9824384@gmail.com",
-  phone: "+91 98765 43210",
-  phoneHref: "tel:+919876543210",
+  phone: "+91 9087 608 722",
+  phoneHref: "tel:+919087608722",
   cvUrl: "/cv.pdf", // put the PDF in /public
   available: true, // false hides the availability dot
   availability: "Available for projects & training",
@@ -765,7 +752,7 @@ export const PORTFOLIO = {
   stats: [
     { value: "13", label: "Projects" },
     { value: "4", label: "Categories" },
-    { value: "3+", label: "Years" },
+    { value: "2+", label: "Years" },
   ],
   filters: ["All", "Full Stack", "EdTech", "Web Apps", "Websites & Tools"],
   emptyText: "No projects in this category yet.",
@@ -1042,6 +1029,31 @@ export const PORTFOLIO = {
         { src: ecom_3, caption: "Cart view" },
         { src: ecom_4, caption: "Checkout & Payment" },
         { src: ecom_5, caption: "Product View" },
+      ],
+    },
+     {
+      slug: "job-portal-ui",
+      title: "Job Portal UI",
+      type: "Job portal interface design",
+      category: "Web Apps",
+      year: "2025",
+      cover: jp_1,
+      summary:
+        "A modern job portal UI with a home page, job search page and candidate profile page.",
+      links: { live: "", github: "" },
+      stack: ["React", "Tailwind CSS"],
+      overview:
+        "A clean, responsive *job portal interface* covering the three pages candidates use most: the home page, searching for jobs, and managing their profile.",
+      features: [
+        "Home page with featured jobs and quick search",
+        "Job search page with filters",
+        "Candidate profile page",
+        "Modern, fully responsive design",
+      ],
+      screenshots: [
+        { src: jp_1, caption: "Home page" },
+        { src: jp_2, caption: "Job search page" },
+        { src: jp_3, caption: "Profile page" },
       ],
     },
     {
