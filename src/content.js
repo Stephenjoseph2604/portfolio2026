@@ -265,7 +265,7 @@ export const HERO = {
     ring: "Years of experience • Developer • Trainer • ",
   },
   stats: [
-    { value: "2000+", label: "Students trained" },
+    { value: "1000+", label: "Students trained" },
     { value: "10+", label: "Projects shipped" },
   ],
   stackLabel: "Core stack",
@@ -336,7 +336,7 @@ export const TRAINED_AT = {
   },
   metrics: [
     {
-      value: "2000+",
+      value: "1000+",
       label: "Students trained",
       note: "Colleges & corporate batches",
     },
@@ -653,15 +653,15 @@ export const ABOUT = {
   paragraphs: [
     "I specialise in *Java Full Stack* and *MERN Stack* development, with strong expertise in databases, RESTful APIs, and modern frameworks.",
     "Hands-on experience managing the complete application lifecycle — from requirement analysis and system design to development, testing, deployment, and production support.",
-    "Deeply involved in corporate training and academic mentoring. Conducted programs in colleges and institutions, mentoring *2000+ students* through industry-ready projects.",
+    "Deeply involved in corporate training and academic mentoring. Conducted programs in colleges and institutions, mentoring *1000+ students* through industry-ready projects.",
     "Currently expanding into *AI-driven development*, integrating intelligent solutions into modern software systems.",
   ],
   quote:
     "I believe in continuous learning, clean architecture, and empowering others through knowledge — whether through code or the classroom.",
   stats: [
-    { value: "2000+", label: "Trainees" },
+    { value: "1000+", label: "Trainees" },
     { value: "10+", label: "Projects" },
-    { value: "3+", label: "Years XP" },
+    { value: "2+", label: "Years XP" },
   ],
   ctaPrimary: { label: "Get in touch", to: "/contact" },
   ctaSecondary: { label: "See my work", to: "/portfolio" },
@@ -1602,7 +1602,7 @@ export const EXPERIENCE = {
     "A timeline of roles, projects, and learning milestones, from an internship to building enterprise products and training hundreds of students.",
   stats: [
     { value: "2+", label: "Years XP" },
-    { value: "2000+", label: "Students trained" },
+    { value: "1000+", label: "Students trained" },
     { value: "10+", label: "Projects built" },
     { value: "3", label: "Companies" },
   ],
@@ -1639,7 +1639,7 @@ export const EXPERIENCE = {
         "Joined before completing my degree. I develop software for the company's IT startup and train students and professionals in Java Full Stack, MERN, databases and more.",
       highlights: [
         "Delivered workshops and programs at 10+ colleges across Tamil Nadu and Karnataka, from 1-day sessions to a 3-month MERN course",
-        "Trained 2000+ students through hands-on, project-based sessions",
+        "Trained 1000+ students through hands-on, project-based sessions",
         "Built full-stack products including Xplore 360 and Xamify",
         "Designed curriculum for Java Full Stack, MERN, MySQL, Python and web development",
         "Ran resume, portfolio and career guidance sessions",
